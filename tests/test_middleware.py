@@ -156,3 +156,11 @@ class BrowserReloadMiddlewareTests(SimpleTestCase):
             + b'"></script>'
             + b"</body></html>"
         )
+
+    def test_non_get_request(self):
+        for method in ("post", "put", "delete"):
+            request = getattr(self.request_factory, method)("/")
+            self.response = HttpResponse("<html><body></body></html>")
+            response = self.middleware(request)
+            assert isinstance(response, HttpResponse)
+            assert response.content == b"<html><body></body></html>"
