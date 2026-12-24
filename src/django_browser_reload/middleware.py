@@ -57,6 +57,7 @@ class BrowserReloadMiddleware:
     def maybe_inject(self, request: HttpRequest, response: HttpResponseBase) -> None:
         if (
             not settings.DEBUG
+            or request.method != "GET"
             or getattr(response, "streaming", False)
             or response.headers.get("content-encoding", "")
             or response.headers.get("content-type", "").split(";", 1)[0] != "text/html"
