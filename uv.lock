@@ -2,24 +2,11 @@ version = 1
 revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
-    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "platform_python_implementation == 'PyPy' and extra == 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and extra == 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.15' and platform_python_implementation != 'PyPy' and extra == 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
+    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy'",
+    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy'",
+    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy'",
+    "python_full_version < '3.12' and platform_python_implementation == 'PyPy'",
+    "python_full_version < '3.12' and platform_python_implementation != 'PyPy'",
 ]
 conflicts = [[
     { package = "django-browser-reload", group = "django52" },
@@ -49,16 +36,20 @@ wheels = [
 name = "autobahn"
 version = "26.11.2"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version < '3.12' and platform_python_implementation == 'PyPy'",
+    "python_full_version < '3.12' and platform_python_implementation != 'PyPy'",
+]
 dependencies = [
-    { name = "cbor2", version = "5.9.0", source = { registry = "https://pypi.org/simple" }, marker = "platform_python_implementation == 'PyPy' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
-    { name = "cbor2", version = "6.3.0", source = { registry = "https://pypi.org/simple" }, marker = "platform_python_implementation != 'PyPy' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
-    { name = "cffi" },
-    { name = "cryptography" },
-    { name = "hyperlink" },
-    { name = "msgpack", marker = "platform_python_implementation == 'CPython' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
-    { name = "txaio" },
-    { name = "u-msgpack-python", marker = "platform_python_implementation != 'CPython' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
-    { name = "ujson" },
+    { name = "cbor2", version = "5.9.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' and platform_python_implementation == 'PyPy' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
+    { name = "cbor2", version = "6.3.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' and platform_python_implementation != 'PyPy' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
+    { name = "cffi", marker = "python_full_version < '3.12' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
+    { name = "cryptography", marker = "python_full_version < '3.12' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
+    { name = "hyperlink", marker = "python_full_version < '3.12' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
+    { name = "msgpack", marker = "python_full_version < '3.12' and platform_python_implementation == 'CPython' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
+    { name = "txaio", version = "26.11.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
+    { name = "u-msgpack-python", marker = "python_full_version < '3.12' and platform_python_implementation != 'CPython' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
+    { name = "ujson", marker = "python_full_version < '3.12' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/48/ed/60f8f640591e62f4adf3441a950e917a4700a9703b24be287b8d9713b713/autobahn-26.11.2.tar.gz", hash = "sha256:01565594de3e1d1aaec7145ef7d6d67ec1c1f51412f6aa426e33f8b787b17bef", size = 14383351, upload-time = "2026-11-25T20:21:45.538Z" }
 wheels = [
@@ -97,6 +88,62 @@ wheels = [
 ]
 
 [[package]]
+name = "autobahn"
+version = "26.12.1"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy'",
+    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy'",
+    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy'",
+]
+dependencies = [
+    { name = "cbor2", version = "5.9.0", source = { registry = "https://pypi.org/simple" }, marker = "platform_python_implementation == 'PyPy'" },
+    { name = "cbor2", version = "6.3.0", source = { registry = "https://pypi.org/simple" }, marker = "platform_python_implementation != 'PyPy'" },
+    { name = "cffi" },
+    { name = "cryptography" },
+    { name = "hyperlink" },
+    { name = "msgpack", marker = "platform_python_implementation == 'CPython'" },
+    { name = "txaio", version = "26.12.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "u-msgpack-python", marker = "platform_python_implementation != 'CPython'" },
+    { name = "ujson" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/5e/3a/ae98b2078eead068cef79f30752e98f68c47b3fe667cb53453ac47d0f66f/autobahn-26.12.1.tar.gz", hash = "sha256:50456a64c107b92684f1238bd1be73b0a64ba06127f67efdebcf6ac8a892b928", size = 14395923, upload-time = "2026-12-23T17:05:18.976Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/7c/2f/1e33394701573120318b19c6d16fd4266b5cc6d53d1d6d785e87609077c8/autobahn-26.12.1-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:e60762cf0bd71468180d13f2164da7a0d5f35033191ba0ba8d9beab1de5d2b5a", size = 2061236, upload-time = "2026-12-23T17:04:22.062Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/10/a52633c5714c9171a14992d508d73d3ffd3ec304e5d952806e9bf8b4033c/autobahn-26.12.1-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:6d5c21d2fe56293bc8ccfa8499433e8c5520f86f51c41b7c9a7b877c363aba12", size = 2142946, upload-time = "2026-12-23T17:04:24.097Z" },
+    { url = "https://files.pythonhosted.org/packages/33/c2/f04ce82e8154c3b02baf92c70f1085872e5701d4c35d8541300b0432d95b/autobahn-26.12.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:bf05695061c575b5626c11dd13c95effe85a96a8f6c54d04c3081370fae73b9c", size = 2314902, upload-time = "2026-12-23T17:04:25.995Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/97/8b5c9f67750dfd613bd26eb7dc9bcae8ba0ce02d1597ff985aff67aa4c29/autobahn-26.12.1-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:1e8c641120bfd14d35c67e3172f81c35c9a7aaaefed4bd8f65eb989b4482fbec", size = 3238025, upload-time = "2026-12-23T17:04:28.395Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/cb/3d9139aead121063d9150fcab8f8818f4cd5e60148888ade234d0c393bc3/autobahn-26.12.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:6ad7406eb2aeba0b07567582734ce90aa561f783160bc36d1e3d9e17d8f681ba", size = 3465570, upload-time = "2026-12-23T17:04:30.445Z" },
+    { url = "https://files.pythonhosted.org/packages/a2/6d/dcfd8723f2f62a01ba2a0228efccfcf48c3bed93a530d215c22cdbdae016/autobahn-26.12.1-cp312-cp312-win_amd64.whl", hash = "sha256:03e78ef7013d4a8c2a4ad0be9fa034dbc67ec21be6c06fc74e7f2f2220b1ddf8", size = 2242648, upload-time = "2026-12-23T17:04:32.164Z" },
+    { url = "https://files.pythonhosted.org/packages/2a/8a/af300313b9da70b0057b531eaca0e4a739bbe3e9c403e9603b2e87a8104a/autobahn-26.12.1-cp312-cp312-win_arm64.whl", hash = "sha256:094470230d0cc170f28d1fb19b2882345eb43da561261d938b7b4a1b8f8c1e0e", size = 2123372, upload-time = "2026-12-23T17:04:33.856Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/0f/026dc93425d2c24181c4c7b918e4500f08ab76839c0c58324a26dc23a922/autobahn-26.12.1-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:3b81d952eea49cc1f89a97602e2dc97ad57c58fdc6217a67e518068635a0c408", size = 2061238, upload-time = "2026-12-23T17:04:35.414Z" },
+    { url = "https://files.pythonhosted.org/packages/29/81/9f1c759689b1339e5eac7097292f5b6dc49f4da1a737140dce31f88ef8a5/autobahn-26.12.1-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:8efae2ef280208d92fcd5d1950ee99faf185e054592a9c558f1a00af88f8deb9", size = 2142923, upload-time = "2026-12-23T17:04:37.146Z" },
+    { url = "https://files.pythonhosted.org/packages/53/3f/5a57334b4b46aa7717f3f47c4c1148ae8c85a5c957c61b5b3196045d86df/autobahn-26.12.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:fe68a35cff4dc23c754eb7477db3f894fe97dbbb4d87a926e504053729ad7eed", size = 2314872, upload-time = "2026-12-23T17:04:38.689Z" },
+    { url = "https://files.pythonhosted.org/packages/8d/1a/14c9dc5483e74a48f1094fa8a010c8d7f74dff29209d9339a80475d3a793/autobahn-26.12.1-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:5bbe210a3f7c5bba60858458d7e8eac4d3c75753fa26992b6f30c216c74f8516", size = 3237992, upload-time = "2026-12-23T17:04:40.374Z" },
+    { url = "https://files.pythonhosted.org/packages/17/e2/48e966c22584396ff924d0dbdcd98597bb3d243b6322c966c4a4a0a95962/autobahn-26.12.1-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:275c92ce870b3fcbed7d31ef3a7bd38654a913c77efe940197d0b53e6b5e4cd9", size = 3465541, upload-time = "2026-12-23T17:04:42.053Z" },
+    { url = "https://files.pythonhosted.org/packages/a1/6c/b0eb98438d3fdc34a0a425d05f692ae92d53451222af29295b63fd9cfe24/autobahn-26.12.1-cp313-cp313-win_amd64.whl", hash = "sha256:d6ffeb281fbe28a70ae52f11f57caf20beb31405cf30baf076e9e91cc9c4fee1", size = 2237511, upload-time = "2026-12-23T17:04:43.749Z" },
+    { url = "https://files.pythonhosted.org/packages/4e/7f/2aafead01312452055a15504c5bc4397f2ab50ee28ebfa2013f8bdf2c8b8/autobahn-26.12.1-cp313-cp313-win_arm64.whl", hash = "sha256:30089d11027c35fa3842fd316b821dfe7c5d0e38ccdd89c76af858f488deca19", size = 2118293, upload-time = "2026-12-23T17:04:45.556Z" },
+    { url = "https://files.pythonhosted.org/packages/42/6d/91fd3afac679f4dfa77ca784e638ad1256597cb8712878916d4bbba56b67/autobahn-26.12.1-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:6e656e5df90e08e653779cda53235d77994eb01fbe7a3e7ae1614d57ff5320d2", size = 2047671, upload-time = "2026-12-23T17:04:47.668Z" },
+    { url = "https://files.pythonhosted.org/packages/78/84/f2031941fdb6d27bccb676733f2dc68626d5080a79f1456e9c88205a7db7/autobahn-26.12.1-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:e962c7fdc3f103ef056383085a4287225a3800fd99b59e2807eb954a7e531c30", size = 2142435, upload-time = "2026-12-23T17:04:49.172Z" },
+    { url = "https://files.pythonhosted.org/packages/3c/f7/d8acef8956f5697e78759c3715efb531f4fb3af4a2545e8b9457f3cbf432/autobahn-26.12.1-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:58538b61c06b69a183f5e3929028495bae6a24668aa81fdd87e2e4abf77b582a", size = 2314611, upload-time = "2026-12-23T17:04:50.823Z" },
+    { url = "https://files.pythonhosted.org/packages/40/8e/d9c3bed62746f09ce505989264895b301e813aa0b0d567c2b232527205c3/autobahn-26.12.1-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:64c103341afd644603c2d865a9c2761bd9d3a2263956e97126df25a7488debba", size = 3237613, upload-time = "2026-12-23T17:04:52.369Z" },
+    { url = "https://files.pythonhosted.org/packages/4e/a2/92054091e8b13e6823582c605e3f3dffdd191bd030d2edce542b9b6e5641/autobahn-26.12.1-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:c49ed7d0d35b301daf6ef33cd3f9f52d0604e11c112cdb53a23ff67832a336a0", size = 3465093, upload-time = "2026-12-23T17:04:54.117Z" },
+    { url = "https://files.pythonhosted.org/packages/6a/aa/68bd1ca94ac7994c6c3060ee77f4a0e04966754ae11002f19a5322c55315/autobahn-26.12.1-cp314-cp314-win_amd64.whl", hash = "sha256:c325747b10f3b761a666d2d95c7a3ba8452be108ffb9a5125e3a60dcb098ff01", size = 2271005, upload-time = "2026-12-23T17:04:55.605Z" },
+    { url = "https://files.pythonhosted.org/packages/47/35/1eb04bd7f84889c8eef9bf21389ff0517094767c5d9dd7cbdbac5aff4565/autobahn-26.12.1-cp314-cp314-win_arm64.whl", hash = "sha256:48453b337a6d944659ab074d76a39acb887edc1e6b53f0e642910876eb353d41", size = 2154220, upload-time = "2026-12-23T17:04:57.264Z" },
+    { url = "https://files.pythonhosted.org/packages/94/1c/f90c2046ae03ddebf940744d876c46df83453f47704d15d9787e0932d340/autobahn-26.12.1-cp315-cp315-macosx_15_0_arm64.whl", hash = "sha256:c7cbfc24e0593a9512723264f0aeaaed6a76f251d06643b16e181a29723974b2", size = 2047746, upload-time = "2026-12-23T17:04:58.965Z" },
+    { url = "https://files.pythonhosted.org/packages/a5/49/b8e6eda6b47ceb25b8e9b6dc8caee761c933ce73d58bbbe9c7be901f46be/autobahn-26.12.1-cp315-cp315-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:ce653e893604252fd43b2677d8dd28f1879fa8a3fa4086d64edb283a858b1e75", size = 2142876, upload-time = "2026-12-23T17:05:00.636Z" },
+    { url = "https://files.pythonhosted.org/packages/ee/37/973b24bcdd5d76186c41a66e3944a3a38cdf2b55fb32e32cd670a69fb42f/autobahn-26.12.1-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:519cd81fd5e1ce382b1112f716579254ac5784c2dde7088134546b633a57d2ed", size = 2314863, upload-time = "2026-12-23T17:05:02.383Z" },
+    { url = "https://files.pythonhosted.org/packages/d7/bb/2d1566322d99a8d8ae43e431a3857c97cd7bb98df740c34d81ed53dbd969/autobahn-26.12.1-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:43a5ca858d171ac2c10140044624e0f8173ed5e2230b19db2d764be3a44a7448", size = 3238026, upload-time = "2026-12-23T17:05:03.907Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/f5/46977633d064b52c0de91af9a36a8e0506781281cb6673a27ec95ef5e310/autobahn-26.12.1-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:616f68d9c3192b7e52edaf3e455e700fc5ac0a44a9ee01f415bf75c97b3ef465", size = 3465264, upload-time = "2026-12-23T17:05:05.675Z" },
+    { url = "https://files.pythonhosted.org/packages/42/e6/afe22141f04b3bed9daf38e8859eb96c7a66a842c862faa666738644f823/autobahn-26.12.1-cp315-cp315-win_amd64.whl", hash = "sha256:53c8d662b7abab37fc168515faa275a652c4d2a24cbcee52b31083c70763a898", size = 2268454, upload-time = "2026-12-23T17:05:07.851Z" },
+    { url = "https://files.pythonhosted.org/packages/85/5c/87228b75c5cf54d82cc2f1ec3a480ca0822547715508e4bd4b5e631ec701/autobahn-26.12.1-cp315-cp315-win_arm64.whl", hash = "sha256:4c17b85a916bf0ec408bc8367b85e5429e1f37cafbd76079c96073e91a530388", size = 2151819, upload-time = "2026-12-23T17:05:09.488Z" },
+    { url = "https://files.pythonhosted.org/packages/cf/ec/c1de331f99e3a13e31b57cf707ceaf3ea7176277d12da18f996b54c8a5a2/autobahn-26.12.1-pp312-pypy312_pp80-macosx_15_0_arm64.whl", hash = "sha256:fdfc68c5e868ce0a007eb4df8d7793e77733e646e17f02ecef0acb4a80aa4ba2", size = 2042590, upload-time = "2026-12-23T17:05:11.346Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/bb/d5c89e8a228631b3a79ac006ff8c19895ecb8b0239443e3915e8363ccc6f/autobahn-26.12.1-pp312-pypy312_pp80-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:e482085a2a8742fddaf252f30482c65eb178e09310a9efdfc36bda70c6c31248", size = 716606, upload-time = "2026-12-23T17:05:13.549Z" },
+    { url = "https://files.pythonhosted.org/packages/97/dc/1f0f2453c4d5df1042b65bc441c55bc4068d3cb86fcc3ddf4e7721dd409f/autobahn-26.12.1-pp312-pypy312_pp80-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:d369c1b034f835a355a3b7966895782aa76337792ff63d645745e81ed3e8b41e", size = 2267445, upload-time = "2026-12-23T17:05:15.057Z" },
+    { url = "https://files.pythonhosted.org/packages/7e/f2/95101ad53b94d14704cb6f4ed1d78a90ca3329cc2839ed622d701cdf5c89/autobahn-26.12.1-pp312-pypy312_pp80-win_amd64.whl", hash = "sha256:00e9e28dfefb0b50667adca04db7f59afd652706cc662fee21ffb21648ad020e", size = 2240612, upload-time = "2026-12-23T17:05:16.82Z" },
+]
+
+[[package]]
 name = "automat"
 version = "25.4.16"
 source = { registry = "https://pypi.org/simple" }
@@ -110,13 +157,8 @@ name = "cbor2"
 version = "5.9.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "platform_python_implementation == 'PyPy' and extra == 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
+    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy'",
+    "python_full_version < '3.12' and platform_python_implementation == 'PyPy'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/bd/cb/09939728be094d155b5d4ac262e39877875f5f7e36eea66beb359f647bd0/cbor2-5.9.0.tar.gz", hash = "sha256:85c7a46279ac8f226e1059275221e6b3d0e370d2bb6bd0500f9780781615bcea", size = 111231, upload-time = "2026-03-22T15:56:50.638Z" }
 wheels = [
@@ -156,17 +198,9 @@ name = "cbor2"
 version = "6.3.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and extra == 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.15' and platform_python_implementation != 'PyPy' and extra == 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
+    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy'",
+    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy'",
+    "python_full_version < '3.12' and platform_python_implementation != 'PyPy'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/df/61/be007e3421969a4a318b486e4eaf4205872bbc1baf063ea7e679f74015cf/cbor2-6.3.0.tar.gz", hash = "sha256:fd4d6b3533e966eec3fb33ce0f17e925fc09b512500ab7770867ebec7d7d5dc1", size = 105625, upload-time = "2026-11-13T22:58:56.425Z" }
 wheels = [
@@ -549,7 +583,8 @@ version = "4.2.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
-    { name = "autobahn" },
+    { name = "autobahn", version = "26.11.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or extra == 'group-21-django-browser-reload-django52' and (extra == 'group-21-django-browser-reload-django60' or extra == 'group-21-django-browser-reload-django61') or extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'" },
+    { name = "autobahn", version = "26.12.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "twisted", extra = ["tls"] },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/ed/23/81d442839029f3f343e536650ee49dbfb5a444520876fadb5b5f19f33c02/daphne-4.2.3.tar.gz", hash = "sha256:1c458f81926b37301cadc8ec1b6316d9a5db53fba061fc4826610395fe5d5c81", size = 47898, upload-time = "2026-07-21T13:15:19.753Z" }
@@ -562,15 +597,11 @@ name = "django"
 version = "5.2.20"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version < '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra == 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "platform_python_implementation == 'PyPy' and extra == 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and extra == 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.15' and platform_python_implementation != 'PyPy' and extra == 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation == 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
-    "python_full_version < '3.12' and platform_python_implementation != 'PyPy' and extra != 'group-21-django-browser-reload-django52' and extra != 'group-21-django-browser-reload-django60' and extra != 'group-21-django-browser-reload-django61'",
+    "python_full_version < '3.12' and platform_python_implementation == 'PyPy'",
+    "python_full_version < '3.12' and platform_python_implementation != 'PyPy'",
+    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy'",
+    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy'",
+    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy'",
 ]
 dependencies = [
     { name = "asgiref", marker = "python_full_version < '3.12' or extra == 'group-21-django-browser-reload-django52' or (extra == 'group-21-django-browser-reload-django60' and extra == 'group-21-django-browser-reload-django61')" },
@@ -976,11 +1007,11 @@ wheels = [
 
 [[package]]
 name = "pygments"
-version = "2.21.0"
+version = "2.21.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz", hash = "sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c", size = 5005329, upload-time = "2026-08-17T08:02:48.824Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz", hash = "sha256:53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d", size = 5025033, upload-time = "2026-12-22T15:22:01.358Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl", hash = "sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9", size = 1250147, upload-time = "2026-08-17T08:02:44.912Z" },
+    { url = "https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl", hash = "sha256:25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6", size = 1256096, upload-time = "2026-12-22T15:21:59.604Z" },
 ]
 
 [[package]]
@@ -1125,9 +1156,27 @@ tls = [
 name = "txaio"
 version = "26.11.1"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version < '3.12' and platform_python_implementation == 'PyPy'",
+    "python_full_version < '3.12' and platform_python_implementation != 'PyPy'",
+]
 sdist = { url = "https://files.pythonhosted.org/packages/82/26/c253124dde1852627af0c9d2023bae3254a8ee6637a2c91be8d222a007c3/txaio-26.11.1.tar.gz", hash = "sha256:036e11153f7cf73351ad4d001dbda3b139941cac0708a39b8fb663482383d3d9", size = 377003, upload-time = "2026-11-30T20:23:02.425Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/0a/96/9fcf565bea5b26dfbe6ef4be54155cdfcb7dad2c854e8c52f7856d1f4378/txaio-26.11.1-py3-none-any.whl", hash = "sha256:c0f8f8d3571112ada72dbb4d2282dc9aca895e392283c2a63eb301386375e072", size = 31371, upload-time = "2026-11-30T20:23:00.892Z" },
+]
+
+[[package]]
+name = "txaio"
+version = "26.12.1"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.12' and platform_python_implementation == 'PyPy'",
+    "python_full_version >= '3.15' and platform_python_implementation != 'PyPy'",
+    "python_full_version >= '3.12' and python_full_version < '3.15' and platform_python_implementation != 'PyPy'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/8e/9f/126e2c5517b6ce9ca5128b2e4c7c69f565ccb77f76ed904bc4be5e738dd4/txaio-26.12.1.tar.gz", hash = "sha256:00b0da63035300c8b678b68aee4a8eaa6532e14c9452936967169bb22a691ab1", size = 377444, upload-time = "2026-12-23T14:31:38.167Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c8/14/a0e5149d1f2afb04b46d90da5ea4a7b58bf63f810eb81b3b31201299060a/txaio-26.12.1-py3-none-any.whl", hash = "sha256:3070706cd127ebbca058f4f89e8740d49bada01853707733a112a2f2bc95b0cc", size = 31367, upload-time = "2026-12-23T14:31:36.752Z" },
 ]
 
 [[package]]
