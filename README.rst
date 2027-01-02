@@ -119,6 +119,21 @@ See below for a more detailed explanation, under “How It Works”.
 
 On Django 6.0+ with ``ContentSecurityPolicyMiddleware``, the ``<script>`` tag will include `the Content Security Policy (CSP) nonce <https://docs.djangoproject.com/en/6.0/howto/csp/#nonce-config>`__.
 
+You can temporarily disable reloading for the current browser tab/session from the browser dev console:
+
+.. code-block:: javascript
+
+    djangoBrowserReload.disable()
+
+This persists in ``sessionStorage`` across page navigations in the same tab.
+To re-enable reloading, run:
+
+.. code-block:: javascript
+
+    djangoBrowserReload.enable()
+
+You can also check the current state with ``djangoBrowserReload.isDisabled()``.
+
 Template tag
 ------------
 
